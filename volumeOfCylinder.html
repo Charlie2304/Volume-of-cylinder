@@ -1,0 +1,23 @@
+<html>
+<head>
+<title>Volume of Cylinder Where does this go</title>
+<script>
+function Vol_of_Cylinder()
+{
+    var radius = document.getElementById("T1").value;
+    var height = document.getElementById("T2").value;
+   // var vol = Math.round(3.142 * radius * radius * height * 100) / 100;
+	 var vol = 3.142 * radius * radius * height;
+    alert('Volume of the Cylinder = ' + vol);
+}
+</script>
+</head>
+<body>
+<h2>Volume of a Cylinder</h2>
+<label>Enter Radius:</label>
+<input type="text" id="T1"><br><br>
+<label>Enter Height:</label>
+<input type="text" id="T2"><br><br>
+<button onclick="Vol_of_Cylinder()">Calculate Volume</button>
+</body>
+</html>
